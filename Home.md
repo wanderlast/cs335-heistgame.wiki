@@ -1,10 +1,11 @@
-Welcome to the cs335-heistgame wiki!
+#Heist!
 
 ***
 
 #Locations of various structs
 ##main.cpp
 - Button  
+
 > *Rect r* = calls a rectangle struct in fonts.h, this rectangle is the shape of the button  
 > *char text[32]* = words on the button (?)  
 > *int over* = if mouse is over the button (?)  
@@ -24,7 +25,8 @@ Welcome to the cs335-heistgame wiki!
 > *float color[4]* = unused?  
 
 ##lianneL.h
-- Player
+- Player  
+
 > *int status* = changes to 1 when playerinit is called  
 > *int pos[2]*  = player's position (x,y)  
 > int direction = vestigial code from Snake, tells what direction the player is facing  
